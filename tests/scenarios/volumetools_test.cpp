@@ -677,3 +677,29 @@ TEST_F(VolumeToolsTest, FirstAidKeepsTheDiskThroughARefusedCall)
     runPosted();
     EXPECT_FALSE(scenario.application.operations().isBusy(sample::kStick));
 }
+
+TEST_F(VolumeToolsTest, FirstAidDoesNotAdviseToEraseAnXfsVolumeItCouldNotRepair)
+{
+    scenario.model().changeProperties(sample::kMbrLinux, udisks::interface::kBlock,
+                                      {{"IdType", Variant(std::string("xfs"))}});
+    runPosted();
+    select("v:" + sample::kMbrLinux);
+    ASSERT_TRUE(actions.trigger(Action::FirstAid));
+    {
+        auto confirm = over(scenario.driver);
+        ASSERT_TRUE(confirm);
+        confirm->clickText("Run");
+    }
+    runPosted();
+    answer(available(true));
+    EXPECT_EQ(answer(value(Variant(false))).method, "Check");
+    EXPECT_EQ(answer(available(true)).method, "CanRepair");
+    EXPECT_EQ(answer(error("org.freedesktop.UDisks2.Error.Failed", "The filesystem has a dirty log")).method,
+              "Repair");
+    auto dialog = over(scenario.driver);
+    ASSERT_TRUE(dialog);
+    EXPECT_EQ(dialog->text("firstAid:status"), "First Aid process has failed.");
+    const std::string log = dialog->find<TextArea>("firstAid:log")->text();
+    EXPECT_NE(log.find("mount it once"), std::string::npos);
+    EXPECT_EQ(log.find("erase the volume"), std::string::npos);
+}

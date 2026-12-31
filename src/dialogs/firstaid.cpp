@@ -463,7 +463,15 @@ void FirstAid::repairVolume()
                 ++m_unrepaired;
             } else if (!stopOnCancel(result)) {
                 log(format(tr("The repair failed: {message}"), {{"message", result.errorMessage}}));
-                ++m_unrepaired;
+                // xfs_repair leaves a volume alone whose journal still holds
+                // changes: mounting it writes them, and nothing is broken.
+                if (m_volumes[m_index].type == "xfs") {
+                    log(tr("If the volume was not unmounted properly, mount it once, unmount it and run First Aid "
+                           "again."));
+                    ++m_failed;
+                } else {
+                    ++m_unrepaired;
+                }
             }
             remount();
         });

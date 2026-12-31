@@ -2452,3 +2452,7 @@ msgstr ""
 #: cutefish-disk-utility.desktop
 msgid "Disk;Drive;Volume;Partition;Format;Erase;Mount;Image;ISO;USB;"
 msgstr ""
+
+#: src/dialogs/firstaid.cpp
+msgid "If the volume was not unmounted properly, mount it once, unmount it and run First Aid again."
+msgstr ""

@@ -2463,3 +2463,7 @@ msgstr "Disk;Drive;Volume;Partition;Format;Erase;Mount;Image;ISO;USB;Festplatte;
 
 #~ msgid "The disk image holds the running system."
 #~ msgstr "Das Image enthält das laufende System."
+
+#: src/dialogs/firstaid.cpp
+msgid "If the volume was not unmounted properly, mount it once, unmount it and run First Aid again."
+msgstr "Wenn das Volume nicht ordnungsgemäß ausgehängt wurde, hängen Sie es einmal ein und wieder aus und führen Sie Erste Hilfe erneut aus."
