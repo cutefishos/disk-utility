@@ -1,0 +1,2453 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-disk-utility\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-21 01:52+0800\n"
+"PO-Revision-Date: 2026-12-31 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/actions.cpp src/views/diskwindow.cpp
+msgid "View"
+msgstr "תצוגה"
+
+#: src/actions.cpp
+msgid "Add Partition…"
+msgstr "הוספת מחיצה…"
+
+#: src/actions.cpp
+msgid "Delete Partition…"
+msgstr "מחיקת מחיצה…"
+
+#: src/actions.cpp
+msgid "First Aid…"
+msgstr "עזרה ראשונה…"
+
+#: src/actions.cpp
+msgid "Partition…"
+msgstr "חלוקה למחיצות…"
+
+#: src/actions.cpp
+msgid "Erase…"
+msgstr "מחיקה…"
+
+#: src/actions.cpp
+msgid "Restore…"
+msgstr "שחזור…"
+
+#: src/actions.cpp
+msgid "Mount"
+msgstr "עגינה"
+
+#: src/actions.cpp src/dialogs/diskimages.cpp
+msgid "Unmount"
+msgstr "ניתוק עגינה"
+
+#: src/actions.cpp
+msgid "Get Info"
+msgstr "הצגת מידע"
+
+#: src/actions.cpp
+msgid "Eject"
+msgstr "שליפה"
+
+#: src/actions.cpp
+msgid "Rename…"
+msgstr "שינוי שם…"
+
+#: src/actions.cpp
+msgid "Lock"
+msgstr "נעילה"
+
+#: src/actions.cpp
+msgid "Open Disk Image…"
+msgstr "פתיחת דמות דיסק…"
+
+#: src/actions.cpp
+msgid "Blank Image…"
+msgstr "דמות ריקה…"
+
+#: src/actions.cpp
+msgid "Image from Selection…"
+msgstr "דמות מהבחירה…"
+
+#: src/actions.cpp
+msgid "An operation on this disk is in progress."
+msgstr "מתבצעת פעולה בדיסק זה."
+
+#: src/actions.cpp
+msgid "Nothing is restored onto the system's disk: the copy would bring another volume's identity, and the computer could start from the wrong one."
+msgstr "לא מתבצע שחזור לדיסק המערכת. העותק יישא את זהותו של אמצעי אחסון אחר והמחשב עלול לעלות מאמצעי האחסון הלא נכון."
+
+#: src/actions.cpp src/dialogs/partition_plan.cpp
+#: src/dialogs/volume_actions.cpp
+msgid "A Master Boot Record holds at most four partitions."
+msgstr "רשומת אתחול ראשית (MBR) יכולה להכיל עד ארבע מחיצות."
+
+#: src/actions.cpp src/dialogs/partition_plan.cpp
+#: src/dialogs/volume_actions.cpp
+msgid "There is no free space for another partition."
+msgstr "אין מקום פנוי למחיצה נוספת."
+
+#: src/actions.cpp
+msgid "A partition in it is mounted or unlocked."
+msgstr "אחת המחיצות מעוגנת או שהנעילה שלה בוטלה."
+
+#: src/dialogs/choice_button.cpp
+#, python-brace-format
+msgid "{choice} ({reason})"
+msgstr "{choice} ({reason})"
+
+#: src/dialogs/copyprogress.cpp
+msgid "Preparing…"
+msgstr "בהכנה…"
+
+#: src/dialogs/copyprogress.cpp src/dialogs/erase.cpp src/dialogs/partition.cpp
+msgid "Stop"
+msgstr "עצירה"
+
+#: src/dialogs/copyprogress.cpp
+msgid "Stopping…"
+msgstr "מתבצעת עצירה…"
+
+#: src/dialogs/copyprogress.cpp
+msgid "Unmounting…"
+msgstr "העגינה מתנתקת…"
+
+#: src/dialogs/copyprogress.cpp
+msgid "Opening…"
+msgstr "בפתיחה…"
+
+#: src/dialogs/copyprogress.cpp
+msgid "Stopped. The incomplete image file was removed."
+msgstr "הפעולה נעצרה. קובץ הדמות החלקי הוסר."
+
+#: src/dialogs/copyprogress.cpp
+msgid "Stopped."
+msgstr "הפעולה נעצרה."
+
+#: src/dialogs/copyprogress.cpp
+msgid "The destination was overwritten in part. Restore or erase it again before you use it."
+msgstr "חלק מנתוני היעד נדרסו. לפני השימוש יש לבצע שוב שחזור או מחיקה של היעד."
+
+#: src/dialogs/copyprogress.cpp
+msgid "The incomplete image file was removed."
+msgstr "קובץ הדמות החלקי הוסר."
+
+#: src/dialogs/diskimages.cpp
+msgid "The new image could not be mounted."
+msgstr "לא ניתן לעגון את הדמות החדשה."
+
+#: src/dialogs/diskimages.cpp
+#, python-brace-format
+msgid "Restoring “{name}”"
+msgstr "שחזור ״{name}״"
+
+#: src/dialogs/diskimages.cpp
+#, python-brace-format
+msgid "Copying “{source}” onto “{target}”."
+msgstr "העתקת ״{source}״ אל ״{target}״."
+
+#: src/dialogs/diskimages.cpp
+#, python-brace-format
+msgid "“{name}” was restored."
+msgstr "״{name}״ שוחזר."
+
+#: src/dialogs/diskimages.cpp
+msgid "A copy is in progress."
+msgstr "מתבצעת העתקה."
+
+#: src/dialogs/diskimages.cpp src/views/sidebar.cpp
+msgid "Disk Images"
+msgstr "דמויות דיסק"
+
+#: src/dialogs/diskimages.cpp
+msgid "All Files"
+msgstr "כל הקבצים"
+
+#: src/dialogs/diskimages.cpp
+msgid "Open Disk Image"
+msgstr "פתיחת דמות דיסק"
+
+#: src/dialogs/diskimages.cpp
+msgid "Open"
+msgstr "פתיחה"
+
+#: src/dialogs/diskimages.cpp
+msgid "Open read-only"
+msgstr "פתיחה לקריאה בלבד"
+
+#: src/dialogs/diskimages.cpp
+msgid "Restore from Disk Image"
+msgstr "שחזור מדמות דיסק"
+
+#: src/dialogs/diskimages.cpp
+msgid "Choose"
+msgstr "בחירה"
+
+#: src/dialogs/diskimages.cpp
+msgid "Save Image As"
+msgstr "שמירת דמות בשם"
+
+#: src/dialogs/diskimages.cpp
+msgid "Save"
+msgstr "שמירה"
+
+#: src/dialogs/diskimages.cpp
+msgid "Choose a Folder"
+msgstr "בחירת תיקייה"
+
+#: src/dialogs/diskimages.cpp
+#, python-brace-format
+msgid "“{name}” could not be opened."
+msgstr "לא ניתן לפתוח את ״{name}״."
+
+#: src/dialogs/diskimages.cpp src/dialogs/newimage.cpp
+#: src/dialogs/volume_format.cpp
+msgid "Untitled"
+msgstr "ללא שם"
+
+#: src/dialogs/diskimages.cpp
+msgid "The image could not be created."
+msgstr "לא ניתן ליצור את הדמות."
+
+#: src/dialogs/diskimages.cpp
+msgid "The file is an attached disk image. Eject it first."
+msgstr "הקובץ הוא דמות דיסק מחוברת. יש לשלוף אותה תחילה."
+
+#: src/dialogs/diskimages.cpp
+#, python-brace-format
+msgid "The image cannot be saved on “{name}” itself. Choose a folder on another disk."
+msgstr "לא ניתן לשמור את הדמות על ״{name}״ עצמו. יש לבחור תיקייה בדיסק אחר."
+
+#: src/dialogs/diskimages.cpp
+#, python-brace-format
+msgid "“{name}” holds the running system, so it cannot be unmounted to be read."
+msgstr "״{name}״ מכיל את המערכת הפעילה ולכן לא ניתן לנתק את העגינה שלו לצורך קריאה."
+
+#: src/dialogs/diskimages.cpp
+#, python-brace-format
+msgid "Creating “{name}”"
+msgstr "יצירת ״{name}״"
+
+#: src/dialogs/diskimages.cpp
+#, python-brace-format
+msgid "Copying “{source}” into “{file}”."
+msgstr "העתקת ״{source}״ אל הקובץ ״{file}״."
+
+#: src/dialogs/diskimages.cpp
+#, python-brace-format
+msgid "“{file}” was created."
+msgstr "הקובץ ״{file}״ נוצר."
+
+#: src/dialogs/diskimages.cpp
+#, python-brace-format
+msgid "“{name}” must be unmounted to make an image of it."
+msgstr "כדי ליצור דמות של ״{name}״ יש לנתק את העגינה שלו."
+
+#: src/dialogs/diskimages.cpp
+msgid "It is unmounted, and locked when it is encrypted, before it is read, and stays so afterwards."
+msgstr "לפני הקריאה העגינה תנותק, ואם אמצעי האחסון מוצפן הוא גם יינעל. מצב זה יישמר לאחר הקריאה."
+
+#: src/dialogs/diskimages.cpp
+msgid "Another copy is in progress."
+msgstr "מתבצעת העתקה אחרת."
+
+#: src/dialogs/diskimages.cpp
+msgid "Wait for it to finish, or stop it first."
+msgstr "יש להמתין לסיומה או לעצור אותה תחילה."
+
+#: src/dialogs/erase.cpp
+#, python-brace-format
+msgid "Erase “{name}”"
+msgstr "מחיקת ״{name}״"
+
+#: src/dialogs/erase.cpp
+#, python-brace-format
+msgid "Erasing “{name}” deletes every volume on it and everything stored on them. This can't be undone. Choose a name, a format and a partition scheme for it."
+msgstr "מחיקת ״{name}״ תמחק את כל אמצעי האחסון שבו ואת כל הנתונים השמורים בהם. לא ניתן לבטל פעולה זו. יש לבחור שם, תבנית ושיטת חלוקה למחיצות."
+
+#: src/dialogs/erase.cpp
+#, python-brace-format
+msgid "Erasing “{name}” deletes everything stored on it. This can't be undone. Choose a name and a format for it."
+msgstr "מחיקת ״{name}״ תמחק את כל הנתונים השמורים בו. לא ניתן לבטל פעולה זו. יש לבחור שם ותבנית."
+
+#: src/dialogs/erase.cpp src/dialogs/newimage.cpp src/dialogs/partition.cpp
+#: src/dialogs/rename.cpp src/dialogs/volume_actions.cpp
+#: src/udisks/properties.cpp
+msgid "Name"
+msgstr "שם"
+
+#: src/dialogs/erase.cpp src/dialogs/newimage.cpp src/dialogs/partition.cpp
+#: src/dialogs/volume_actions.cpp src/udisks/properties.cpp
+msgid "Format"
+msgstr "תבנית"
+
+#: src/dialogs/erase.cpp src/dialogs/newimage.cpp
+msgid "Scheme"
+msgstr "שיטת חלוקה"
+
+#: src/dialogs/erase.cpp
+msgid "Encrypt"
+msgstr "הצפנה"
+
+#: src/dialogs/erase.cpp src/dialogs/unlock.cpp
+msgid "Passphrase"
+msgstr "ביטוי סיסמה"
+
+#: src/dialogs/erase.cpp src/dialogs/unlock.cpp
+msgid "Required"
+msgstr "חובה"
+
+#: src/dialogs/erase.cpp src/dialogs/newimage.cpp
+msgid "Verify"
+msgstr "אימות"
+
+#: src/dialogs/erase.cpp
+msgid "The volume can only be read after unlocking it with the passphrase. If you forget the passphrase, the data can't be recovered."
+msgstr "ניתן לקרוא את אמצעי האחסון רק לאחר ביטול הנעילה באמצעות ביטוי הסיסמה. אם ביטוי הסיסמה יישכח, לא ניתן יהיה לשחזר את הנתונים."
+
+#: src/dialogs/erase.cpp
+msgid "Security Options…"
+msgstr "אפשרויות אבטחה…"
+
+#: src/dialogs/erase.cpp
+msgid "Erase"
+msgstr "מחיקה"
+
+#: src/dialogs/erase.cpp
+#, python-brace-format
+msgid "needs at least {size}"
+msgstr "נדרשים לפחות {size}"
+
+#: src/dialogs/erase.cpp
+#, python-brace-format
+msgid "{format} can't be chosen: {reason}"
+msgstr "לא ניתן לבחור בתבנית {format}: {reason}"
+
+#: src/dialogs/erase.cpp
+msgid "The passphrases don't match."
+msgstr "ביטויי הסיסמה אינם זהים."
+
+#: src/dialogs/erase.cpp
+#, python-brace-format
+msgid "A Master Boot Record reaches only the first {reach} of “{name}”; the other {rest} stay unused. Choose GUID Partition Map to use all of it."
+msgstr "רשומת אתחול ראשית (MBR) מכסה רק את {reach} הראשונים של ״{name}״. יתרת השטח, {rest}, לא תנוצל. כדי לנצל את כל השטח יש לבחור בטבלת מחיצות GUID."
+
+#: src/dialogs/erase.cpp
+msgid "The data is overwritten with zeros first, which takes as long as writing the whole volume once."
+msgstr "תחילה ייכתבו אפסים על הנתונים. הפעולה נמשכת כמו כתיבה אחת על כל אמצעי האחסון."
+
+#: src/dialogs/erase.cpp
+msgid "Quick Erase"
+msgstr "מחיקה מהירה"
+
+#: src/dialogs/erase.cpp
+msgid "Zero Out Data"
+msgstr "איפוס הנתונים"
+
+#: src/dialogs/erase.cpp src/dialogs/partition.cpp
+msgid "Done"
+msgstr "סיום"
+
+#: src/dialogs/erase.cpp src/dialogs/partition.cpp
+#, python-brace-format
+msgid "Step {step} of {count}"
+msgstr "שלב {step} מתוך {count}"
+
+#: src/dialogs/erase.cpp src/dialogs/partition.cpp
+#, python-brace-format
+msgid "Stopping “{step}”…"
+msgstr "עצירת ״{step}״…"
+
+#: src/dialogs/erase.cpp
+#, python-brace-format
+msgid "“{name}” was erased."
+msgstr "״{name}״ נמחק."
+
+#: src/dialogs/erase.cpp
+#, python-brace-format
+msgid "“{name}” was erased only in part and has no usable volume now. Erase it again to use it."
+msgstr "״{name}״ נמחק באופן חלקי בלבד וכעת אין בו אמצעי אחסון שמיש. כדי להשתמש בו יש למחוק אותו שוב."
+
+#: src/dialogs/erase.cpp
+#, python-brace-format
+msgid "“{name}” was not erased; nothing stored on it was changed."
+msgstr "״{name}״ לא נמחק. הנתונים השמורים בו לא השתנו."
+
+#: src/dialogs/erase.cpp src/dialogs/partition.cpp
+#, python-brace-format
+msgid "“{step}” was stopped before it finished."
+msgstr "״{step}״ נעצר לפני שהסתיים."
+
+#: src/dialogs/erase.cpp src/dialogs/partition.cpp
+#, python-brace-format
+msgid "“{step}” was cancelled."
+msgstr "״{step}״ בוטל."
+
+#: src/dialogs/erase.cpp src/dialogs/partition.cpp
+#, python-brace-format
+msgid "“{step}” failed."
+msgstr "״{step}״ נכשל."
+
+#: src/dialogs/erase.cpp src/dialogs/partition.cpp
+#, python-brace-format
+msgid "“{step}” failed: {message}"
+msgstr "״{step}״ נכשל: {message}"
+
+#: src/dialogs/firstaid.cpp
+msgid "Hide Details"
+msgstr "הסתרת פרטים"
+
+#: src/dialogs/firstaid.cpp
+msgid "Show Details"
+msgstr "הצגת פרטים"
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "Checking {format} volumes needs {tool}, which is not installed."
+msgstr "לבדיקת אמצעי אחסון בתבנית {format} נדרש הכלי {tool}, שאינו מותקן."
+
+#: src/dialogs/firstaid.cpp src/dialogs/identity_guard.cpp
+#, python-brace-format
+msgid "“{name}” is no longer there."
+msgstr "״{name}״ אינו קיים עוד."
+
+#: src/dialogs/firstaid.cpp
+msgid "First Aid checks every volume on the disk for errors and repairs the ones it finds. Mounted volumes are unmounted while they are checked and mounted again afterwards."
+msgstr "כלי העזרה הראשונה בודק את כל אמצעי האחסון בדיסק ומתקן שגיאות שנמצאו. העגינה של אמצעים מעוגנים תנותק בזמן הבדיקה והם יעוגנו שוב בסיומה."
+
+#: src/dialogs/firstaid.cpp
+msgid "First Aid checks every volume on the disk for errors and repairs the ones it finds."
+msgstr "כלי העזרה הראשונה בודק את כל אמצעי האחסון בדיסק ומתקן שגיאות שנמצאו."
+
+#: src/dialogs/firstaid.cpp
+msgid "First Aid checks the volume for errors and repairs the ones it finds. The volume is unmounted while it is checked, so its files can’t be used until it’s done."
+msgstr "כלי העזרה הראשונה בודק את אמצעי האחסון ומתקן שגיאות שנמצאו. העגינה תנותק בזמן הבדיקה ולא ניתן יהיה להשתמש בקבצים עד לסיומה."
+
+#: src/dialogs/firstaid.cpp
+msgid "First Aid checks the volume for errors and repairs the ones it finds."
+msgstr "כלי העזרה הראשונה בודק את אמצעי האחסון ומתקן שגיאות שנמצאו."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "Run First Aid on “{name}”?"
+msgstr "להפעיל עזרה ראשונה על ״{name}״?"
+
+#: src/dialogs/firstaid.cpp
+msgid "Run"
+msgstr "הפעלה"
+
+#: src/dialogs/firstaid.cpp
+msgid "There are no volumes to check."
+msgstr "אין אמצעי אחסון לבדיקה."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "Checking “{name}”…"
+msgstr "בדיקת ״{name}״…"
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "“{name}” is no longer there. Skipped."
+msgstr "״{name}״ אינו קיים עוד. הבדיקה דולגה."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "“{name}” is locked. Unlock it to check it. Skipped."
+msgstr "״{name}״ נעול. יש לבטל את הנעילה כדי לבדוק אותו. הבדיקה דולגה."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "“{name}” holds no file system First Aid can check. Skipped."
+msgstr "״{name}״ אינו מכיל מערכת קבצים שכלי העזרה הראשונה יכול לבדוק. הבדיקה דולגה."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "Checking “{name}” ({device}, {format})."
+msgstr "בדיקת ״{name}״ ({device}, {format})."
+
+#: src/dialogs/firstaid.cpp
+msgid "unknown format"
+msgstr "תבנית לא ידועה"
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "UDisks2 could not tell whether {format} volumes can be checked. Try again later."
+msgstr "לא ניתן לקבוע באמצעות UDisks2 אם אפשר לבדוק אמצעי אחסון בתבנית {format}. נא לנסות שוב מאוחר יותר."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "{format} volumes can’t be checked: {tool} is not installed."
+msgstr "לא ניתן לבדוק אמצעי אחסון בתבנית {format} כי {tool} אינו מותקן."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "Unmounting “{name}”."
+msgstr "ניתוק העגינה של ״{name}״."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "“{name}” is in use and can’t be unmounted. Close the files and quit the programs using it, then run First Aid again."
+msgstr "״{name}״ נמצא בשימוש ולא ניתן לנתק את העגינה שלו. יש לסגור את הקבצים ואת התוכניות שמשתמשים בו ולהפעיל שוב את כלי העזרה הראשונה."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "“{name}” is in use by {programs} and can’t be unmounted. Close their files on it or quit them, then run First Aid again."
+msgstr "״{name}״ נמצא בשימוש על ידי {programs} ולא ניתן לנתק את העגינה שלו. יש לסגור את הקבצים של תוכניות אלו או לצאת מהן ולהפעיל שוב את כלי העזרה הראשונה."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "“{name}” could not be unmounted: {message}"
+msgstr "ניתוק העגינה של ״{name}״ נכשל: {message}"
+
+#: src/dialogs/firstaid.cpp
+msgid "Checking the file system."
+msgstr "בדיקת מערכת הקבצים."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "The check failed: {message}"
+msgstr "הבדיקה נכשלה: {message}"
+
+#: src/dialogs/firstaid.cpp
+msgid "The file system appears to be OK."
+msgstr "נראה שמערכת הקבצים תקינה."
+
+#: src/dialogs/firstaid.cpp
+msgid "The file system has errors."
+msgstr "נמצאו שגיאות במערכת הקבצים."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "UDisks2 could not tell whether {format} volumes can be repaired."
+msgstr "לא ניתן לקבוע באמצעות UDisks2 אם אפשר לתקן אמצעי אחסון בתבנית {format}."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "{format} volumes can’t be repaired: {tool} is not installed."
+msgstr "לא ניתן לתקן אמצעי אחסון בתבנית {format} כי {tool} אינו מותקן."
+
+#: src/dialogs/firstaid.cpp
+msgid "Repairing the file system."
+msgstr "תיקון מערכת הקבצים."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "Repairing “{name}”…"
+msgstr "תיקון ״{name}״…"
+
+#: src/dialogs/firstaid.cpp
+msgid "The file system was repaired."
+msgstr "מערכת הקבצים תוקנה."
+
+#: src/dialogs/firstaid.cpp
+msgid "The file system could not be repaired."
+msgstr "לא ניתן לתקן את מערכת הקבצים."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "The repair failed: {message}"
+msgstr "התיקון נכשל: {message}"
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "Mounting “{name}” again."
+msgstr "עגינה מחדש של ״{name}״."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "“{name}” could not be mounted again: {message}"
+msgstr "לא ניתן לעגון מחדש את ״{name}״: {message}"
+
+#: src/dialogs/firstaid.cpp
+msgid "First Aid was cancelled."
+msgstr "פעולת העזרה הראשונה בוטלה."
+
+#: src/dialogs/firstaid.cpp
+msgid "First Aid found errors it could not repair. Back up the data you can and erase the volume."
+msgstr "כלי העזרה הראשונה מצא שגיאות שלא הצליח לתקן. יש לגבות את הנתונים שניתן להציל ולמחוק את אמצעי האחסון."
+
+#: src/dialogs/firstaid.cpp
+msgid "First Aid process has failed."
+msgstr "תהליך העזרה הראשונה נכשל."
+
+#: src/dialogs/firstaid.cpp
+msgid "First Aid process has completed."
+msgstr "תהליך העזרה הראשונה הסתיים."
+
+#: src/dialogs/firstaid.cpp
+#, python-brace-format
+msgid "{n} volume was skipped."
+msgid_plural "{n} volumes were skipped."
+msgstr[0] "הבדיקה דילגה על אמצעי אחסון {n}."
+msgstr[1] "הבדיקה דילגה על {n} אמצעי אחסון."
+
+#: src/dialogs/firstaid.cpp
+msgid "First Aid"
+msgstr "עזרה ראשונה"
+
+#: src/dialogs/identity_guard.cpp
+msgid "It was removed or replaced by another disk, so nothing more is done to it."
+msgstr "הדיסק הוסר או הוחלף בדיסק אחר ולכן לא יבוצעו בו פעולות נוספות."
+
+#: src/dialogs/info.cpp
+msgid "S.M.A.R.T. Details…"
+msgstr "פרטי S.M.A.R.T.…"
+
+#: src/dialogs/mount.cpp
+msgid " and "
+msgstr " ו"
+
+#: src/dialogs/mount.cpp
+#, python-brace-format
+msgid "“{name}” couldn’t be mounted."
+msgstr "לא ניתן לעגון את ״{name}״."
+
+#: src/dialogs/mount.cpp
+#, python-brace-format
+msgid "“{name}” couldn’t be unmounted."
+msgstr "לא ניתן לנתק את העגינה של ״{name}״."
+
+#: src/dialogs/mount.cpp
+#, python-brace-format
+msgid "“{name}” couldn’t be locked."
+msgstr "לא ניתן לנעול את ״{name}״."
+
+#: src/dialogs/mount.cpp
+#, python-brace-format
+msgid "“{name}” couldn’t be ejected."
+msgstr "לא ניתן לשלוף את ״{name}״."
+
+#: src/dialogs/mount.cpp
+msgid "A program is still using a file on it. Close the files and quit the programs using it, then try again."
+msgstr "תוכנית עדיין משתמשת בקובץ שנמצא בו. יש לסגור את הקבצים ואת התוכניות שמשתמשים בו ולנסות שוב."
+
+#: src/dialogs/mount.cpp
+#, python-brace-format
+msgid "It is in use by {programs}. Close their files on it or quit them, then try again."
+msgstr "נמצא בשימוש על ידי {programs}. יש לסגור את הקבצים של תוכניות אלו או לצאת מהן ולנסות שוב."
+
+#: src/dialogs/mount.cpp
+msgid "Another operation on this disk is still running."
+msgstr "עדיין מתבצעת פעולה אחרת בדיסק זה."
+
+#: src/dialogs/newimage.cpp
+msgid "New Blank Image"
+msgstr "דמות ריקה חדשה"
+
+#: src/dialogs/newimage.cpp
+msgid "Save As"
+msgstr "שמירה בשם"
+
+#: src/dialogs/newimage.cpp
+msgid "Where"
+msgstr "מיקום"
+
+#: src/dialogs/newimage.cpp
+msgid "Choose…"
+msgstr "בחירה…"
+
+#: src/dialogs/newimage.cpp src/dialogs/partition.cpp
+#: src/dialogs/volume_actions.cpp src/udisks/properties.cpp
+msgid "Size"
+msgstr "גודל"
+
+#: src/dialogs/newimage.cpp src/udisks/properties.cpp
+msgid "None"
+msgstr "ללא"
+
+#: src/dialogs/newimage.cpp src/udisks/properties.cpp
+msgid "Encryption"
+msgstr "הצפנה"
+
+#: src/dialogs/newimage.cpp
+msgid "Encrypted with a Password"
+msgstr "מוצפן בסיסמה"
+
+#: src/dialogs/newimage.cpp
+msgid "Password"
+msgstr "סיסמה"
+
+#: src/dialogs/newimage.cpp
+msgid "Create"
+msgstr "יצירה"
+
+#: src/dialogs/newimage.cpp
+msgid "Type a name for the image file."
+msgstr "יש להקליד שם לקובץ הדמות."
+
+#: src/dialogs/newimage.cpp
+msgid "The folder is no longer there."
+msgstr "התיקייה אינה קיימת עוד."
+
+#: src/dialogs/newimage.cpp
+#, python-brace-format
+msgid "A file named “{name}” already exists in this folder."
+msgstr "כבר קיים בתיקייה זו קובץ בשם ״{name}״."
+
+#: src/dialogs/newimage.cpp
+msgid "Type a size, such as 100 MB."
+msgstr "יש להקליד גודל, למשל 100 MB."
+
+#: src/dialogs/newimage.cpp
+#, python-brace-format
+msgid "A {format} image needs at least {size}."
+msgstr "לדמות בתבנית {format} נדרשים לפחות {size}."
+
+#: src/dialogs/newimage.cpp
+msgid "Type a password for the image."
+msgstr "יש להקליד סיסמה לדמות."
+
+#: src/dialogs/newimage.cpp
+msgid "The passwords do not match."
+msgstr "הסיסמאות אינן זהות."
+
+#: src/dialogs/newimage.cpp
+msgid "Creating the file…"
+msgstr "יצירת הקובץ…"
+
+#: src/dialogs/newimage.cpp
+msgid "Attaching the image…"
+msgstr "חיבור הדמות…"
+
+#: src/dialogs/newimage.cpp
+msgid "Creating the partition map…"
+msgstr "יצירת טבלת המחיצות…"
+
+#: src/dialogs/newimage.cpp
+msgid "Formatting…"
+msgstr "אתחול מערכת הקבצים…"
+
+#: src/dialogs/newimage.cpp
+msgid "Mounting…"
+msgstr "עגינה…"
+
+#: src/dialogs/partition.cpp src/dialogs/volume_actions.cpp
+msgid "Add Partition"
+msgstr "הוספת מחיצה"
+
+#: src/dialogs/partition.cpp
+msgid "Delete Partition"
+msgstr "מחיקת מחיצה"
+
+#: src/dialogs/partition.cpp
+#, python-brace-format
+msgid "Partition “{name}”"
+msgstr "חלוקת ״{name}״ למחיצות"
+
+#: src/dialogs/partition.cpp
+#, python-brace-format
+msgid "“{name}” ({size}) has no partition map. Click + to add partitions; Apply creates a GUID Partition Map for them, erasing what is on the disk."
+msgstr "ל־״{name}״ ({size}) אין טבלת מחיצות. לחיצה על + תוסיף מחיצות. לחיצה על ״החלה״ תיצור להן טבלת מחיצות GUID ותמחק את תוכן הדיסק."
+
+#: src/dialogs/partition.cpp
+#, python-brace-format
+msgid "{scheme}, {size}. Click + to add a partition, drag the handles on the rim to resize. Nothing changes until you click Apply."
+msgstr "{scheme}, {size}. לחיצה על + תוסיף מחיצה. לשינוי הגודל אפשר לגרור את הידיות שבהיקף. השינויים ייכנסו לתוקף רק לאחר לחיצה על ״החלה״."
+
+#: src/dialogs/partition.cpp
+msgid "Revert"
+msgstr "ביטול השינויים"
+
+#: src/dialogs/partition.cpp
+msgid "Apply"
+msgstr "החלה"
+
+#: src/dialogs/partition.cpp
+msgid "Free Space"
+msgstr "שטח פנוי"
+
+#: src/dialogs/partition.cpp src/views/detailcontent.cpp
+msgid "Unformatted"
+msgstr "ללא מערכת קבצים"
+
+#: src/dialogs/partition.cpp
+#, python-brace-format
+msgid "Between {minimum} and {maximum}."
+msgstr "בין {minimum} לבין {maximum}."
+
+#: src/dialogs/partition.cpp
+msgid "How far the filesystem can shrink is only known when it is applied; a shrink runs before anything is deleted."
+msgstr "רק בעת החלת השינויים יתברר עד כמה ניתן להקטין את מערכת הקבצים. ההקטנה תתבצע לפני כל מחיקה."
+
+#: src/dialogs/partition.cpp
+#, python-brace-format
+msgid "Changing the format erases everything on “{name}”."
+msgstr "שינוי התבנית ימחק את כל הנתונים על ״{name}״."
+
+#: src/dialogs/partition.cpp
+msgid "Click + to add a partition in this free space."
+msgstr "לחיצה על + תוסיף מחיצה בשטח הפנוי הזה."
+
+#: src/dialogs/partition.cpp src/dialogs/volume_actions.cpp
+#, python-brace-format
+msgid "{format} can't be made: {reason}"
+msgstr "לא ניתן ליצור מערכת בתבנית {format}: {reason}"
+
+#: src/dialogs/partition.cpp
+#, python-brace-format
+msgid "These steps will be taken on “{name}”, in this order:"
+msgstr "השלבים הבאים יתבצעו ב־״{name}״ לפי הסדר הבא:"
+
+#: src/dialogs/partition.cpp
+msgid "Deleted and erased volumes lose everything stored on them. Resizing can take a while; keep the disk connected until it is done."
+msgstr "כל הנתונים באמצעי אחסון שיימחקו או יאותחלו יאבדו. שינוי הגודל עשוי להימשך זמן מה. יש להשאיר את הדיסק מחובר עד לסיום."
+
+#: src/dialogs/partition.cpp
+msgid "Resizing can take a while; keep the disk connected until it is done."
+msgstr "שינוי הגודל עשוי להימשך זמן מה. יש להשאיר את הדיסק מחובר עד לסיום."
+
+#: src/dialogs/partition.cpp
+msgid "Back"
+msgstr "חזרה"
+
+#: src/dialogs/partition.cpp src/udisks/properties.cpp
+#: src/views/detailcontent.cpp
+msgid "Partition"
+msgstr "חלוקה למחיצות"
+
+#: src/dialogs/partition.cpp
+#, python-brace-format
+msgid "“{name}” was partitioned."
+msgstr "״{name}״ חולק למחיצות."
+
+#: src/dialogs/partition.cpp
+#, python-brace-format
+msgid "Nothing was changed on “{name}”."
+msgstr "לא בוצעו שינויים ב־״{name}״."
+
+#: src/dialogs/partition.cpp
+#, python-brace-format
+msgid "“{name}” was partitioned only in part: “{step}” may have changed it before it failed."
+msgstr "״{name}״ חולק למחיצות באופן חלקי בלבד. ייתכן שהשלב ״{step}״ שינה אותו לפני שנכשל."
+
+#: src/dialogs/partition.cpp
+#, python-brace-format
+msgid "“{name}” was partitioned only in part: the first {count} steps were taken."
+msgstr "״{name}״ חולק למחיצות באופן חלקי בלבד. בוצעו {count} השלבים הראשונים."
+
+#: src/dialogs/partition_plan.cpp
+msgid "Encrypted volumes can't be resized here."
+msgstr "לא ניתן לשנות כאן את הגודל של אמצעי אחסון מוצפנים."
+
+#: src/dialogs/partition_plan.cpp
+msgid "The partition has no filesystem that can be resized."
+msgstr "אין במחיצה מערכת קבצים שניתן לשנות את גודלה."
+
+#: src/dialogs/partition_plan.cpp
+msgid "Checking whether the filesystem can be resized…"
+msgstr "נבדקת האפשרות לשנות את גודל מערכת הקבצים…"
+
+#: src/dialogs/partition_plan.cpp
+#, python-brace-format
+msgid "Resizing {format} needs {tool}, which is not installed."
+msgstr "לשינוי הגודל של {format} נדרש הכלי {tool}, שאינו מותקן."
+
+#: src/dialogs/partition_plan.cpp
+#, python-brace-format
+msgid "{format} can't be resized."
+msgstr "לא ניתן לשנות את הגודל של {format}."
+
+#: src/dialogs/partition_plan.cpp
+#, python-brace-format
+msgid "Unmount “{name}” to shrink it."
+msgstr "כדי להקטין את ״{name}״ יש לנתק את העגינה שלו."
+
+#: src/dialogs/partition_plan.cpp
+#, python-brace-format
+msgid "Unmount “{name}” to grow it."
+msgstr "כדי להגדיל את ״{name}״ יש לנתק את העגינה שלו."
+
+#: src/dialogs/partition_plan.cpp
+#, python-brace-format
+msgid "Mount “{name}” to shrink it."
+msgstr "כדי להקטין את ״{name}״ יש לעגון אותו."
+
+#: src/dialogs/partition_plan.cpp
+#, python-brace-format
+msgid "Mount “{name}” to grow it."
+msgstr "כדי להגדיל את ״{name}״ יש לעגון אותו."
+
+#: src/dialogs/partition_plan.cpp
+#, python-brace-format
+msgid "{format} can't shrink."
+msgstr "לא ניתן להקטין את {format}."
+
+#: src/dialogs/partition_plan.cpp
+#, python-brace-format
+msgid "{format} can't grow."
+msgstr "לא ניתן להגדיל את {format}."
+
+#: src/dialogs/partition_plan.cpp src/dialogs/volume_actions.cpp
+msgid "The partition map holds no more partitions."
+msgstr "אין מקום למחיצות נוספות בטבלת המחיצות."
+
+#: src/dialogs/partition_plan.cpp
+msgid "Extended partitions and the partitions inside them can't be changed here."
+msgstr "לא ניתן לשנות כאן מחיצות מורחבות או את המחיצות שבתוכן."
+
+#: src/dialogs/partition_plan.cpp
+#, python-brace-format
+msgid "“{name}” is too small for {format}, which needs at least {size}."
+msgstr "״{name}״ קטן מדי לתבנית {format}, שדורשת לפחות {size}."
+
+#: src/dialogs/partition_plan.cpp
+#, python-brace-format
+msgid "“{name}” can't be resized."
+msgstr "לא ניתן לשנות את הגודל של ״{name}״."
+
+#: src/dialogs/partition_plan.cpp
+#, python-brace-format
+msgid "“{name}” can't be smaller than {size}."
+msgstr "הגודל של ״{name}״ אינו יכול להיות קטן מ־{size}."
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Unmount “{name}”"
+msgstr "ניתוק העגינה של ״{name}״"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Lock “{name}”"
+msgstr "נעילת ״{name}״"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Delete “{name}”"
+msgstr "מחיקת ״{name}״"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Shrink the filesystem of “{name}” to {size}"
+msgstr "הקטנת מערכת הקבצים של ״{name}״ לגודל {size}"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Resize “{name}” to {size}"
+msgstr "שינוי הגודל של ״{name}״ ל־{size}"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Grow the filesystem of “{name}” to fill its partition"
+msgstr "הגדלת מערכת הקבצים של ״{name}״ עד למילוי המחיצה שלה"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Create a {scheme} on “{name}”"
+msgstr "יצירת {scheme} על ״{name}״"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Erase “{name}” as encrypted {format}"
+msgstr "מחיקת ״{name}״ ואתחול בתבנית {format} מוצפנת"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Erase “{name}” as {format}"
+msgstr "מחיקת ״{name}״ ואתחול בתבנית {format}"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Create “{name}”, encrypted {format}, {size}"
+msgstr "יצירת ״{name}״ בתבנית {format} מוצפנת, {size}"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Create “{name}”, {format}, {size}"
+msgstr "יצירת ״{name}״ בתבנית {format}, {size}"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Rename “{name}” to “{label}”"
+msgstr "שינוי השם ״{name}״ ל־״{label}״"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Unmounting “{name}”…"
+msgstr "ניתוק העגינה של ״{name}״…"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Locking “{name}”…"
+msgstr "נעילת ״{name}״…"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Deleting “{name}”…"
+msgstr "מחיקת ״{name}״…"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Resizing the filesystem of “{name}”…"
+msgstr "שינוי הגודל של מערכת הקבצים של ״{name}״…"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Resizing “{name}”…"
+msgstr "שינוי הגודל של ״{name}״…"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Creating the partition map on “{name}”…"
+msgstr "יצירת טבלת המחיצות על ״{name}״…"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Erasing “{name}”…"
+msgstr "מחיקת ״{name}״…"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Creating “{name}”…"
+msgstr "יצירת ״{name}״…"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "Renaming “{name}”…"
+msgstr "שינוי השם של ״{name}״…"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "“{name}” is no longer the one the changes were made for."
+msgstr "״{name}״ אינו עוד היעד שעבורו תוכננו השינויים."
+
+#: src/dialogs/plan_runner.cpp src/images/transfer.cpp
+msgid "The disk was removed or replaced by another."
+msgstr "הדיסק הוסר או הוחלף באחר."
+
+#: src/dialogs/rename.cpp
+msgid "Rename Volume"
+msgstr "שינוי שם אמצעי האחסון"
+
+#: src/dialogs/rename.cpp
+msgid "Rename"
+msgstr "שינוי שם"
+
+#: src/dialogs/rename.cpp
+#, python-brace-format
+msgid "{format} names have up to {n} characters and are kept in capitals."
+msgstr "שמות בתבנית {format} מוגבלים ל־{n} תווים ונשמרים באותיות גדולות."
+
+#: src/dialogs/rename.cpp
+#, python-brace-format
+msgid "{format} names have up to {n} characters."
+msgstr "שמות בתבנית {format} מוגבלים ל־{n} תווים."
+
+#: src/dialogs/rename.cpp
+msgid "The volume could not be renamed."
+msgstr "לא ניתן לשנות את שם אמצעי האחסון."
+
+#: src/dialogs/restore.cpp
+#, python-brace-format
+msgid "Restore “{name}”"
+msgstr "שחזור ״{name}״"
+
+#: src/dialogs/restore.cpp
+#, python-brace-format
+msgid "Choose a volume, disk or disk image to copy onto “{name}”. Everything on “{name}” is erased and replaced with the copy."
+msgstr "יש לבחור אמצעי אחסון, דיסק או דמות דיסק להעתקה אל ״{name}״. כל הנתונים ב־״{name}״ יימחקו ויוחלפו בעותק."
+
+#: src/dialogs/restore.cpp
+msgid "Restore From"
+msgstr "שחזור מתוך"
+
+#: src/dialogs/restore.cpp
+msgid "Image…"
+msgstr "דמות…"
+
+#: src/dialogs/restore.cpp
+msgid "Restore"
+msgstr "שחזור"
+
+#: src/dialogs/restore.cpp
+#, python-brace-format
+msgid "{name} ({device}, {size})"
+msgstr "{name} ({device}, {size})"
+
+#: src/dialogs/restore.cpp
+#, python-brace-format
+msgid "“{name}” is no longer there. Choose another source."
+msgstr "״{name}״ אינו קיים עוד. יש לבחור מקור אחר."
+
+#: src/dialogs/restore.cpp
+msgid "Choose a disk image, or attach a disk to restore from."
+msgstr "יש לבחור דמות דיסק או לחבר דיסק לשחזור ממנו."
+
+#: src/dialogs/restore.cpp
+#, python-brace-format
+msgid "Everything on “{target}” is replaced with the contents of “{source}”. This cannot be undone."
+msgstr "כל הנתונים ב־״{target}״ יוחלפו בתוכן של ״{source}״. לא ניתן לבטל פעולה זו."
+
+#: src/dialogs/restore.cpp
+#, python-brace-format
+msgid "“{source}” is unmounted before it is read, and stays so afterwards."
+msgstr "העגינה של ״{source}״ תנותק לפני הקריאה ותישאר מנותקת לאחריה."
+
+#: src/dialogs/restore.cpp
+#, python-brace-format
+msgid "Erase “{target}”?"
+msgstr "למחוק את ״{target}״?"
+
+#: src/dialogs/restore.cpp
+msgid "Erase and Restore"
+msgstr "מחיקה ושחזור"
+
+#: src/dialogs/restore.cpp
+msgid "The restore could not start."
+msgstr "לא ניתן להתחיל את השחזור."
+
+#: src/dialogs/smart.cpp src/udisks/properties.cpp
+msgid "S.M.A.R.T."
+msgstr "S.M.A.R.T."
+
+#: src/dialogs/smart.cpp
+#, python-brace-format
+msgid "The attributes could not be read: {message}"
+msgstr "לא ניתן לקרוא את המאפיינים: {message}"
+
+#: src/dialogs/smart.cpp
+#, python-brace-format
+msgid "The self-test could not be started: {message}"
+msgstr "לא ניתן להתחיל את הבדיקה העצמית: {message}"
+
+#: src/dialogs/smart.cpp
+msgid "Status"
+msgstr "מצב"
+
+#: src/dialogs/smart.cpp src/udisks/properties.cpp
+msgid "Temperature"
+msgstr "טמפרטורה"
+
+#: src/dialogs/smart.cpp src/udisks/properties.cpp
+msgid "Powered On"
+msgstr "זמן פעילות"
+
+#: src/dialogs/smart.cpp src/udisks/properties.cpp
+msgid "Bad Sectors"
+msgstr "מגזרים פגומים"
+
+#: src/dialogs/smart.cpp src/udisks/properties.cpp
+msgid "Critical Warnings"
+msgstr "אזהרות קריטיות"
+
+#: src/dialogs/smart.cpp
+msgid "Self-Test"
+msgstr "בדיקה עצמית"
+
+#: src/dialogs/smart.cpp
+msgid "Last Read"
+msgstr "קריאה אחרונה"
+
+#: src/dialogs/smart.cpp
+msgid "Attributes"
+msgstr "מאפיינים"
+
+#: src/dialogs/smart.cpp
+#, python-brace-format
+msgid "Failing: {value}"
+msgstr "כשל: {value}"
+
+#: src/dialogs/smart.cpp
+msgid "Health"
+msgstr "תקינות"
+
+#: src/dialogs/smart.cpp
+msgid "Run Self-Test"
+msgstr "הפעלת בדיקה עצמית"
+
+#: src/dialogs/unlock.cpp
+msgid "Unlock Volume"
+msgstr "ביטול נעילת אמצעי אחסון"
+
+#: src/dialogs/unlock.cpp
+#, python-brace-format
+msgid "Enter the passphrase to unlock “{name}”."
+msgstr "יש להזין את ביטוי הסיסמה לביטול הנעילה של ״{name}״."
+
+#: src/dialogs/unlock.cpp
+msgid "Unlock"
+msgstr "ביטול נעילה"
+
+#: src/dialogs/unlock.cpp
+msgid "The passphrase is incorrect."
+msgstr "ביטוי הסיסמה שגוי."
+
+#: src/dialogs/unlock.cpp
+msgid "The volume could not be unlocked."
+msgstr "לא ניתן לבטל את נעילת אמצעי האחסון."
+
+#: src/dialogs/volume_actions.cpp
+#, python-brace-format
+msgid "Up to {size} of free space, from {offset} into the disk."
+msgstr "עד {size} של שטח פנוי, החל ממרחק {offset} מתחילת הדיסק."
+
+#: src/dialogs/volume_actions.cpp
+msgid "Add"
+msgstr "הוספה"
+
+#: src/dialogs/volume_actions.cpp
+#, python-brace-format
+msgid "{format} needs at least {size}."
+msgstr "לתבנית {format} נדרשים לפחות {size}."
+
+#: src/dialogs/volume_actions.cpp
+#, python-brace-format
+msgid "Added “{name}”."
+msgstr "״{name}״ נוסף."
+
+#: src/dialogs/volume_actions.cpp
+msgid "The partition could not be added."
+msgstr "לא ניתן להוסיף את המחיצה."
+
+#: src/dialogs/volume_actions.cpp
+msgid "Everything stored on the partition is deleted. This can't be undone."
+msgstr "כל הנתונים השמורים במחיצה יימחקו. לא ניתן לבטל פעולה זו."
+
+#: src/dialogs/volume_actions.cpp
+#, python-brace-format
+msgid "“{name}”"
+msgstr "״{name}״"
+
+#: src/dialogs/volume_actions.cpp
+#, python-brace-format
+msgid "The partitions in it, {names}, and everything stored on them are deleted. This can't be undone."
+msgstr "המחיצות שבתוכה, {names}, וכל הנתונים השמורים בהן יימחקו. לא ניתן לבטל פעולה זו."
+
+#: src/dialogs/volume_actions.cpp
+#, python-brace-format
+msgid "Delete “{name}”?"
+msgstr "למחוק את ״{name}״?"
+
+#: src/dialogs/volume_actions.cpp
+msgid "Delete"
+msgstr "מחיקה"
+
+#: src/dialogs/volume_actions.cpp
+#, python-brace-format
+msgid "Deleted “{name}”."
+msgstr "״{name}״ נמחק."
+
+#: src/dialogs/volume_actions.cpp
+#, python-brace-format
+msgid "“{name}” could not be deleted."
+msgstr "לא ניתן למחוק את ״{name}״."
+
+#: src/dialogs/volume_format.cpp
+msgid "FAT32 (MS-DOS)"
+msgstr "FAT32 (MS-DOS)"
+
+#: src/dialogs/volume_format.cpp src/udisks/describe.cpp
+#: src/udisks/properties.cpp
+msgid "Swap"
+msgstr "שטח החלפה"
+
+#: src/dialogs/volume_format.cpp
+msgid "The name can't contain control characters."
+msgstr "השם אינו יכול להכיל תווי בקרה."
+
+#: src/dialogs/volume_format.cpp
+msgid "FAT32 names can only use unaccented letters, digits and simple punctuation."
+msgstr "שמות בתבנית FAT32 יכולים להכיל רק אותיות ללא סימנים דיאקריטיים, ספרות וסימני פיסוק פשוטים."
+
+#: src/dialogs/volume_format.cpp
+#, python-brace-format
+msgid "FAT32 names can't contain “{character}”."
+msgstr "שמות בתבנית FAT32 אינם יכולים להכיל את התו ״{character}״."
+
+#: src/dialogs/volume_format.cpp
+#, python-brace-format
+msgid "{format} names can have at most {count} characters."
+msgstr "שמות בתבנית {format} יכולים להכיל עד {count} תווים."
+
+#: src/dialogs/volume_format.cpp
+#, python-brace-format
+msgid "{format} names can have at most {count} bytes."
+msgstr "שמות בתבנית {format} מוגבלים ל־{count} בתים."
+
+#: src/dialogs/volume_format.cpp
+msgid "Checking for its tools…"
+msgstr "מתבצע חיפוש אחר הכלים הדרושים…"
+
+#: src/dialogs/volume_format.cpp
+msgid "Its tools are not installed."
+msgstr "הכלים הדרושים אינם מותקנים."
+
+#: src/dialogs/volume_format.cpp
+#, python-brace-format
+msgid "Needs {tool}, which is not installed."
+msgstr "נדרש הכלי {tool}, שאינו מותקן."
+
+#: src/images/copy.cpp
+#, python-brace-format
+msgid "The source could not be read: {reason}"
+msgstr "לא ניתן לקרוא את המקור: {reason}"
+
+#: src/images/copy.cpp
+msgid "The destination is too small."
+msgstr "היעד קטן מדי."
+
+#: src/images/copy.cpp
+#, python-brace-format
+msgid "The destination could not be written: {reason}"
+msgstr "לא ניתן לכתוב ליעד: {reason}"
+
+#: src/images/copy.cpp
+msgid "The source ended before all of it was read."
+msgstr "המקור הסתיים לפני שכל הנתונים נקראו."
+
+#: src/images/copy.cpp
+#, python-brace-format
+msgid "The data could not be saved on the destination: {reason}"
+msgstr "לא ניתן לשמור את הנתונים ביעד: {reason}"
+
+#: src/images/imagefile.cpp
+msgid "There is not enough free space for an image of that size."
+msgstr "אין די מקום פנוי לדמות בגודל זה."
+
+#: src/images/imagefile.cpp
+msgid "A file with that name already exists."
+msgstr "כבר קיים קובץ בשם זה."
+
+#: src/images/imagefile.cpp
+#, python-brace-format
+msgid "The file could not be created: {reason}"
+msgstr "לא ניתן ליצור את הקובץ: {reason}"
+
+#: src/images/imagefile.cpp
+msgid "The file is too large for the disk it is on."
+msgstr "הקובץ גדול מדי לדיסק שבו הוא נמצא."
+
+#: src/images/progress.cpp
+#, python-brace-format
+msgid "{copied} of {total}"
+msgstr "{copied} מתוך {total}"
+
+#: src/images/progress.cpp
+#, python-brace-format
+msgid "{size}/s"
+msgstr "{size} לשנייה"
+
+#: src/images/progress.cpp
+#, python-brace-format
+msgid "About {n} second left"
+msgid_plural "About {n} seconds left"
+msgstr[0] "נותרה כ־{n} שנ׳"
+msgstr[1] "נותרו כ־{n} שניות"
+
+#: src/images/progress.cpp
+#, python-brace-format
+msgid "About {n} minute left"
+msgid_plural "About {n} minutes left"
+msgstr[0] "נותרה כ־{n} דק׳"
+msgstr[1] "נותרו כ־{n} דקות"
+
+#: src/images/progress.cpp
+#, python-brace-format
+msgid "About {n} hour left"
+msgid_plural "About {n} hours left"
+msgstr[0] "נותרה כ־{n} שע׳"
+msgstr[1] "נותרו כ־{n} שעות"
+
+#: src/images/progress.cpp
+#, python-brace-format
+msgid "{amount} ({rate})"
+msgstr "{amount} ({rate})"
+
+#: src/images/transfer.cpp
+msgid "The destination is no longer there."
+msgstr "היעד אינו קיים עוד."
+
+#: src/images/transfer.cpp
+msgid "A volume cannot be restored from itself."
+msgstr "לא ניתן לשחזר אמצעי אחסון מתוך עצמו."
+
+#: src/images/transfer.cpp
+msgid "The source and the destination overlap: one lies inside the other."
+msgstr "המקור והיעד חופפים. אחד מהם נמצא בתוך האחר."
+
+#: src/images/transfer.cpp
+#, python-brace-format
+msgid "The file is compressed ({format}). Decompress it first."
+msgstr "הקובץ דחוס ({format}). יש לחלץ אותו תחילה."
+
+#: src/images/transfer.cpp
+msgid "A disk image cannot be restored onto itself."
+msgstr "לא ניתן לשחזר דמות דיסק על עצמה."
+
+#: src/images/transfer.cpp
+msgid "The disk image is attached and mounted. Eject it first."
+msgstr "דמות הדיסק מחוברת ומעוגנת. יש לשלוף אותה תחילה."
+
+#: src/images/transfer.cpp
+msgid "The source could not be read."
+msgstr "לא ניתן לקרוא את המקור."
+
+#: src/images/transfer.cpp
+#, python-brace-format
+msgid "The source ({source}) is larger than the destination ({destination})."
+msgstr "המקור ({source}) גדול מהיעד ({destination})."
+
+#: src/images/transfer.cpp
+msgid "The source is empty."
+msgstr "המקור ריק."
+
+#: src/images/transfer.cpp
+#, python-brace-format
+msgid "The source could not be opened: {reason}"
+msgstr "לא ניתן לפתוח את המקור: {reason}"
+
+#: src/images/transfer.cpp
+msgid "The source could not be opened."
+msgstr "לא ניתן לפתוח את המקור."
+
+#: src/images/transfer.cpp
+#, python-brace-format
+msgid "The destination could not be opened: {reason}"
+msgstr "לא ניתן לפתוח את היעד: {reason}"
+
+#: src/images/transfer.cpp
+msgid "The destination could not be opened."
+msgstr "לא ניתן לפתוח את היעד."
+
+#: src/udisks/describe.cpp
+msgid "GUID Partition Map"
+msgstr "טבלת מחיצות GUID"
+
+#: src/udisks/describe.cpp
+msgid "Master Boot Record"
+msgstr "רשומת אתחול ראשית (MBR)"
+
+#. TRANSLATORS: a disk without a model name, such as "16 GB Disk".
+#: src/udisks/describe.cpp
+#, python-brace-format
+msgid "{size} Disk"
+msgstr "דיסק בגודל {size}"
+
+#: src/udisks/describe.cpp src/udisks/properties.cpp
+#: src/views/detailcontent.cpp
+msgid "Extended Partition"
+msgstr "מחיצה מורחבת"
+
+#. TRANSLATORS: a volume without a label, named by its size, such as "16 GB Volume".
+#: src/udisks/describe.cpp
+#, python-brace-format
+msgid "{size} Encrypted Volume"
+msgstr "אמצעי אחסון מוצפן בגודל {size}"
+
+#: src/udisks/describe.cpp
+#, python-brace-format
+msgid "{size} Volume"
+msgstr "אמצעי אחסון בגודל {size}"
+
+#: src/udisks/describe.cpp src/udisks/properties.cpp
+msgid "SD Card"
+msgstr "כרטיס SD"
+
+#: src/udisks/describe.cpp src/udisks/properties.cpp
+#: src/views/detailcontent.cpp
+msgid "Disk Image"
+msgstr "דמות דיסק"
+
+#: src/udisks/guard.cpp
+msgid "The device is no longer available."
+msgstr "ההתקן אינו זמין עוד."
+
+#: src/udisks/guard.cpp
+msgid "The disks of the running system could not be found."
+msgstr "לא נמצאו הדיסקים של המערכת הפעילה."
+
+#: src/udisks/guard.cpp
+msgid "The volume holds the running system."
+msgstr "אמצעי האחסון מכיל את המערכת הפעילה."
+
+#: src/udisks/guard.cpp
+msgid "The disk holds the running system."
+msgstr "הדיסק מכיל את המערכת הפעילה."
+
+#: src/udisks/operations.cpp
+msgid "Another operation on this disk is in progress."
+msgstr "מתבצעת פעולה אחרת בדיסק זה."
+
+#: src/udisks/operations.cpp
+msgid "The disk is no longer available."
+msgstr "הדיסק אינו זמין עוד."
+
+#: src/udisks/operations.cpp
+msgid "The disk cannot be ejected."
+msgstr "לא ניתן לשלוף את הדיסק."
+
+#: src/udisks/properties.cpp
+#, python-brace-format
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] "בית {n}"
+msgstr[1] "{n} בתים"
+
+#: src/udisks/properties.cpp
+#, python-brace-format
+msgid "{size} ({bytes})"
+msgstr "{size} ({bytes})"
+
+#: src/udisks/properties.cpp
+msgid "EFI System"
+msgstr "מערכת EFI"
+
+#: src/udisks/properties.cpp
+msgid "BIOS Boot"
+msgstr "אתחול BIOS"
+
+#: src/udisks/properties.cpp
+msgid "Linux Filesystem"
+msgstr "מערכת קבצים של Linux"
+
+#: src/udisks/properties.cpp
+msgid "Linux Root (x86-64)"
+msgstr "שורש Linux ‏(x86-64)"
+
+#: src/udisks/properties.cpp
+msgid "Linux Root (ARM64)"
+msgstr "שורש Linux ‏(ARM64)"
+
+#: src/udisks/properties.cpp
+msgid "Linux Home"
+msgstr "תיקיית הבית של Linux"
+
+#: src/udisks/properties.cpp
+msgid "Linux Extended Boot"
+msgstr "אתחול מורחב של Linux"
+
+#: src/udisks/properties.cpp
+msgid "Linux Swap"
+msgstr "שטח החלפה של Linux"
+
+#: src/udisks/properties.cpp
+msgid "Linux LVM"
+msgstr "Linux LVM"
+
+#: src/udisks/properties.cpp
+msgid "Linux RAID"
+msgstr "Linux RAID"
+
+#: src/udisks/properties.cpp
+msgid "Linux LUKS"
+msgstr "Linux LUKS"
+
+#: src/udisks/properties.cpp
+msgid "Microsoft Basic Data"
+msgstr "נתונים בסיסיים של Microsoft"
+
+#: src/udisks/properties.cpp
+msgid "Microsoft Reserved"
+msgstr "שמור ל־Microsoft"
+
+#: src/udisks/properties.cpp
+msgid "Windows Recovery"
+msgstr "שחזור Windows"
+
+#: src/udisks/properties.cpp
+msgid "Apple HFS+"
+msgstr "Apple HFS+"
+
+#: src/udisks/properties.cpp
+msgid "Apple APFS"
+msgstr "Apple APFS"
+
+#: src/udisks/properties.cpp
+msgid "FAT12"
+msgstr "FAT12"
+
+#: src/udisks/properties.cpp
+msgid "FAT16"
+msgstr "FAT16"
+
+#: src/udisks/properties.cpp
+msgid "Extended"
+msgstr "מורחבת"
+
+#: src/udisks/properties.cpp
+msgid "NTFS or exFAT"
+msgstr "NTFS או exFAT"
+
+#: src/udisks/properties.cpp
+msgid "FAT32"
+msgstr "FAT32"
+
+#: src/udisks/properties.cpp
+msgid "FAT32 (LBA)"
+msgstr "FAT32 (LBA)"
+
+#: src/udisks/properties.cpp
+msgid "FAT16 (LBA)"
+msgstr "FAT16 (LBA)"
+
+#: src/udisks/properties.cpp
+msgid "Extended (LBA)"
+msgstr "מורחבת (LBA)"
+
+#: src/udisks/properties.cpp
+msgid "Linux"
+msgstr "Linux"
+
+#: src/udisks/properties.cpp
+msgid "Linux Extended"
+msgstr "מחיצה מורחבת של Linux"
+
+#: src/udisks/properties.cpp
+msgid "Non-Filesystem Data"
+msgstr "נתונים ללא מערכת קבצים"
+
+#: src/udisks/properties.cpp
+msgid "GPT Protective"
+msgstr "מחיצת הגנה של GPT"
+
+#: src/udisks/properties.cpp
+msgid "Bootable"
+msgstr "ניתן לאתחול"
+
+#: src/udisks/properties.cpp
+msgctxt "partition flag"
+msgid "Required"
+msgstr "נדרשת"
+
+#: src/udisks/properties.cpp
+msgid "Ignored by Firmware"
+msgstr "הקושחה מתעלמת מהמחיצה"
+
+#: src/udisks/properties.cpp
+msgid "Legacy BIOS Bootable"
+msgstr "ניתן לאתחול ב־BIOS ישן"
+
+#: src/udisks/properties.cpp src/views/detailcontent.cpp
+msgid "Read Only"
+msgstr "קריאה בלבד"
+
+#: src/udisks/properties.cpp
+msgid "Hidden"
+msgstr "מוסתרת"
+
+#: src/udisks/properties.cpp
+msgid "No Automount"
+msgstr "ללא עגינה אוטומטית"
+
+#: src/udisks/properties.cpp
+msgid "Acoustic Management Enabled"
+msgstr "ניהול רעש פעיל"
+
+#: src/udisks/properties.cpp
+msgid "Acoustic Management Supported"
+msgstr "תמיכה בניהול רעש"
+
+#: src/udisks/properties.cpp
+msgid "Acoustic Management Recommended Value"
+msgstr "ערך מומלץ לניהול רעש"
+
+#: src/udisks/properties.cpp
+msgid "Active"
+msgstr "פעיל"
+
+#: src/udisks/properties.cpp
+msgid "Power Management (APM) Enabled"
+msgstr "ניהול צריכת חשמל (APM) פעיל"
+
+#: src/udisks/properties.cpp
+msgid "Power Management (APM) Supported"
+msgstr "תמיכה בניהול צריכת חשמל (APM)"
+
+#: src/udisks/properties.cpp
+msgid "Detaches When Unused"
+msgstr "מתנתק כשאינו בשימוש"
+
+#: src/udisks/properties.cpp src/views/detailcontent.cpp
+msgid "Image File"
+msgstr "קובץ דמות"
+
+#: src/udisks/properties.cpp
+msgid "Can Power Off"
+msgstr "ניתן לכיבוי"
+
+#: src/udisks/properties.cpp
+msgid "Unlocked Configuration"
+msgstr "תצורה לאחר ביטול הנעילה"
+
+#: src/udisks/properties.cpp
+msgid "Unlocked Device"
+msgstr "התקן לאחר ביטול הנעילה"
+
+#: src/udisks/properties.cpp
+msgid "Configuration"
+msgstr "תצורה"
+
+#: src/udisks/properties.cpp src/views/detailcontent.cpp
+msgid "Connection"
+msgstr "חיבור"
+
+#: src/udisks/properties.cpp
+msgid "Controller ID"
+msgstr "מזהה בקר"
+
+#: src/udisks/properties.cpp
+msgid "Encrypted Device"
+msgstr "התקן מוצפן"
+
+#: src/udisks/properties.cpp src/views/detailcontent.cpp
+msgid "Device"
+msgstr "התקן"
+
+#: src/udisks/properties.cpp
+msgid "Device Number"
+msgstr "מספר התקן"
+
+#: src/udisks/properties.cpp
+msgid "Drive"
+msgstr "כונן"
+
+#: src/udisks/properties.cpp
+msgid "Ejectable"
+msgstr "ניתן לשליפה"
+
+#: src/udisks/properties.cpp
+msgid "FRU GUID"
+msgstr "מזהה GUID של יחידת FRU"
+
+#: src/udisks/properties.cpp
+msgid "Flags"
+msgstr "דגלים"
+
+#: src/udisks/properties.cpp
+msgid "Mounts Automatically"
+msgstr "עגינה אוטומטית"
+
+#: src/udisks/properties.cpp
+msgid "Icon"
+msgstr "סמל"
+
+#: src/udisks/properties.cpp
+msgid "Hidden from Users"
+msgstr "מוסתר ממשתמשים"
+
+#: src/udisks/properties.cpp
+msgid "Suggested Name"
+msgstr "שם מוצע"
+
+#: src/udisks/properties.cpp
+msgid "Partitionable"
+msgstr "ניתן לחלוקה למחיצות"
+
+#: src/udisks/properties.cpp
+msgid "Symbolic Icon"
+msgstr "סמל סמלי"
+
+#: src/udisks/properties.cpp
+msgid "System Device"
+msgstr "התקן מערכת"
+
+#: src/udisks/properties.cpp
+msgid "Identifier"
+msgstr "מזהה"
+
+#: src/udisks/properties.cpp
+msgid "Label"
+msgstr "תווית"
+
+#: src/udisks/properties.cpp src/views/detailcontent.cpp
+msgid "UUID"
+msgstr "UUID"
+
+#: src/udisks/properties.cpp
+msgid "Contents"
+msgstr "תוכן"
+
+#: src/udisks/properties.cpp
+msgid "Format Version"
+msgstr "גרסת התבנית"
+
+#: src/udisks/properties.cpp
+msgid "Logical Partition"
+msgstr "מחיצה לוגית"
+
+#: src/udisks/properties.cpp
+msgid "RAID Array"
+msgstr "מערך RAID"
+
+#: src/udisks/properties.cpp
+msgid "RAID Member Of"
+msgstr "שייך למערך RAID"
+
+#: src/udisks/properties.cpp
+msgid "Media"
+msgstr "מדיה"
+
+#: src/udisks/properties.cpp
+msgid "Media Present"
+msgstr "קיימת מדיה"
+
+#: src/udisks/properties.cpp
+msgid "Media Change Detected"
+msgstr "זוהה שינוי במדיה"
+
+#: src/udisks/properties.cpp
+msgid "Compatible Media"
+msgstr "מדיה תואמת"
+
+#: src/udisks/properties.cpp
+msgid "Removable Media"
+msgstr "מדיה נשלפת"
+
+#: src/udisks/properties.cpp
+msgid "Header Size"
+msgstr "גודל הכותרת"
+
+#: src/udisks/properties.cpp
+msgid "Model"
+msgstr "דגם"
+
+#: src/udisks/properties.cpp
+msgid "Mount Points"
+msgstr "נקודות עגינה"
+
+#: src/udisks/properties.cpp
+msgid "NVMe Version"
+msgstr "גרסת NVMe"
+
+#: src/udisks/properties.cpp
+msgid "Number"
+msgstr "מספר"
+
+#: src/udisks/properties.cpp
+msgid "Offset"
+msgstr "היסט"
+
+#: src/udisks/properties.cpp
+msgid "Optical"
+msgstr "אופטי"
+
+#: src/udisks/properties.cpp
+msgid "Blank Disc"
+msgstr "תקליטור ריק"
+
+#: src/udisks/properties.cpp
+msgid "Audio Tracks"
+msgstr "רצועות שמע"
+
+#: src/udisks/properties.cpp
+msgid "Data Tracks"
+msgstr "רצועות נתונים"
+
+#: src/udisks/properties.cpp
+msgid "Sessions"
+msgstr "מחזורי צריבה"
+
+#: src/udisks/properties.cpp
+msgid "Tracks"
+msgstr "רצועות"
+
+#: src/udisks/properties.cpp src/views/detailcontent.cpp
+msgid "Partitions"
+msgstr "מחיצות"
+
+#: src/udisks/properties.cpp
+msgid "Power Management Enabled"
+msgstr "ניהול צריכת חשמל פעיל"
+
+#: src/udisks/properties.cpp
+msgid "Power Management Supported"
+msgstr "תמיכה בניהול צריכת חשמל"
+
+#: src/udisks/properties.cpp
+msgid "Preferred Device"
+msgstr "התקן מועדף"
+
+#: src/udisks/properties.cpp
+msgid "Read-Ahead Enabled"
+msgstr "קריאה מראש פעילה"
+
+#: src/udisks/properties.cpp
+msgid "Read-Ahead Supported"
+msgstr "תמיכה בקריאה מראש"
+
+#: src/udisks/properties.cpp
+msgid "Removable"
+msgstr "ניתן להסרה"
+
+#: src/udisks/properties.cpp
+msgid "Firmware Revision"
+msgstr "גרסת הקושחה"
+
+#: src/udisks/properties.cpp
+msgid "Rotation Rate"
+msgstr "מהירות סיבוב"
+
+#: src/udisks/properties.cpp
+msgid "Sanitize Remaining"
+msgstr "יתרה למחיקה יסודית"
+
+#: src/udisks/properties.cpp
+msgid "Sanitize Status"
+msgstr "מצב המחיקה היסודית"
+
+#: src/udisks/properties.cpp
+msgid "Seat"
+msgstr "עמדת עבודה"
+
+#: src/udisks/properties.cpp
+msgid "Enhanced Secure Erase Time"
+msgstr "משך מחיקה מאובטחת משופרת"
+
+#: src/udisks/properties.cpp
+msgid "Secure Erase Time"
+msgstr "משך מחיקה מאובטחת"
+
+#: src/udisks/properties.cpp
+msgid "Security Frozen"
+msgstr "הגדרות האבטחה מוקפאות"
+
+#: src/udisks/properties.cpp
+msgid "Serial Number"
+msgstr "מספר סידורי"
+
+#: src/udisks/properties.cpp
+msgid "Attached by User"
+msgstr "חובר על ידי המשתמש"
+
+#: src/udisks/properties.cpp
+msgid "Sibling Identifier"
+msgstr "מזהה התקן מקביל"
+
+#: src/udisks/properties.cpp
+msgid "S.M.A.R.T. Enabled"
+msgstr "S.M.A.R.T. פעיל"
+
+#: src/udisks/properties.cpp
+msgid "Predicts Failure"
+msgstr "צופה כשל"
+
+#: src/udisks/properties.cpp
+msgid "Attributes Failed in the Past"
+msgstr "מאפיינים שנכשלו בעבר"
+
+#: src/udisks/properties.cpp
+msgid "Attributes Failing"
+msgstr "מאפיינים שמצביעים על כשל"
+
+#: src/udisks/properties.cpp
+msgid "Self-Test Remaining"
+msgstr "יתרת הבדיקה העצמית"
+
+#: src/udisks/properties.cpp
+msgid "Last Self-Test"
+msgstr "בדיקה עצמית אחרונה"
+
+#: src/udisks/properties.cpp
+msgid "S.M.A.R.T. Supported"
+msgstr "תמיכה ב־S.M.A.R.T."
+
+#: src/udisks/properties.cpp
+msgid "S.M.A.R.T. Read"
+msgstr "קריאת S.M.A.R.T."
+
+#: src/udisks/properties.cpp
+msgid "Sort Key"
+msgstr "מפתח מיון"
+
+#: src/udisks/properties.cpp
+msgid "State"
+msgstr "מצב"
+
+#: src/udisks/properties.cpp
+msgid "Subsystem NQN"
+msgstr "מזהה NQN של תת־המערכת"
+
+#: src/udisks/properties.cpp
+msgid "Links"
+msgstr "קישורים"
+
+#: src/udisks/properties.cpp src/views/detailcontent.cpp
+msgid "Partition Map"
+msgstr "טבלת מחיצות"
+
+#: src/udisks/properties.cpp
+msgid "Detected"
+msgstr "זוהה"
+
+#: src/udisks/properties.cpp
+msgid "Media Detected"
+msgstr "זוהתה מדיה"
+
+#: src/udisks/properties.cpp src/views/detailcontent.cpp
+msgid "Type"
+msgstr "סוג"
+
+#: src/udisks/properties.cpp
+msgid "Unallocated Capacity"
+msgstr "קיבולת לא מוקצית"
+
+#: src/udisks/properties.cpp
+msgid "Mount Options"
+msgstr "אפשרויות עגינה"
+
+#: src/udisks/properties.cpp
+msgid "Vendor"
+msgstr "יצרן"
+
+#: src/udisks/properties.cpp
+msgid "World Wide Name"
+msgstr "שם כלל־עולמי (WWN)"
+
+#: src/udisks/properties.cpp
+msgid "Write Cache Enabled"
+msgstr "מטמון כתיבה פעיל"
+
+#: src/udisks/properties.cpp
+msgid "Write Cache Supported"
+msgstr "תמיכה במטמון כתיבה"
+
+#: src/udisks/properties.cpp
+msgid "NVMe Controller"
+msgstr "בקר NVMe"
+
+#: src/udisks/properties.cpp
+msgid "Block Device"
+msgstr "התקן בלוקים"
+
+#: src/udisks/properties.cpp
+msgid "File System"
+msgstr "מערכת קבצים"
+
+#: src/udisks/properties.cpp
+msgid "Yes"
+msgstr "כן"
+
+#: src/udisks/properties.cpp
+msgid "No"
+msgstr "לא"
+
+#: src/udisks/properties.cpp
+msgid "Never"
+msgstr "אף פעם"
+
+#: src/udisks/properties.cpp src/views/detailcontent.cpp
+msgid "Solid State"
+msgstr "כונן מצב מוצק"
+
+#: src/udisks/properties.cpp
+msgid "Unknown"
+msgstr "לא ידוע"
+
+#: src/udisks/properties.cpp
+#, python-brace-format
+msgid "{n} RPM"
+msgstr "{n} סל״ד"
+
+#: src/udisks/properties.cpp
+#, python-brace-format
+msgid "{name} ({type})"
+msgstr "{name} ({type})"
+
+#: src/udisks/properties.cpp
+msgid "Unlocked Block Device"
+msgstr "התקן בלוקים שנעילתו בוטלה"
+
+#: src/udisks/smart.cpp
+msgid "Not Supported"
+msgstr "לא נתמך"
+
+#: src/udisks/smart.cpp
+msgid "Verified"
+msgstr "אומת"
+
+#: src/udisks/smart.cpp
+msgid "Failing"
+msgstr "במצב כשל"
+
+#: src/udisks/smart.cpp
+#, python-brace-format
+msgid "{n} °C"
+msgstr "{n} °C"
+
+#: src/udisks/smart.cpp
+#, python-brace-format
+msgid "{n} hour"
+msgid_plural "{n} hours"
+msgstr[0] "{n} שע׳"
+msgstr[1] "{n} שעות"
+
+#: src/udisks/smart.cpp
+#, python-brace-format
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "יום {n}"
+msgstr[1] "{n} ימים"
+
+#: src/udisks/smart.cpp
+#, python-brace-format
+msgid "{days} ({hours})"
+msgstr "{days} ({hours})"
+
+#: src/udisks/smart.cpp
+msgid "In progress"
+msgstr "בתהליך"
+
+#: src/udisks/smart.cpp
+#, python-brace-format
+msgid "In progress, {n}% left"
+msgstr "בתהליך, נותרו {n}%"
+
+#: src/udisks/smart.cpp
+msgid "Completed without error"
+msgstr "הסתיים ללא שגיאות"
+
+#: src/udisks/smart.cpp
+msgid "Aborted"
+msgstr "הופסק"
+
+#: src/udisks/smart.cpp
+msgid "Interrupted by a reset"
+msgstr "הופסק עקב איפוס"
+
+#: src/udisks/smart.cpp
+msgid "Failed: electrical error"
+msgstr "נכשל עקב תקלה חשמלית"
+
+#: src/udisks/smart.cpp
+msgid "Failed: servo error"
+msgstr "נכשל עקב תקלה במנגנון הסרוו"
+
+#: src/udisks/smart.cpp
+msgid "Failed: read error"
+msgstr "נכשל עקב שגיאת קריאה"
+
+#: src/udisks/smart.cpp
+msgid "Failed: damage found"
+msgstr "נכשל עקב נזק שהתגלה"
+
+#: src/udisks/smart.cpp
+msgid "Failed"
+msgstr "נכשל"
+
+#: src/udisks/smart.cpp
+#, python-brace-format
+msgid "Attribute {n}"
+msgstr "מאפיין {n}"
+
+#: src/udisks/smart.cpp
+#, python-brace-format
+msgid "{n} ms"
+msgstr "{n} אלפיות השנייה"
+
+#: src/udisks/smart.cpp
+#, python-brace-format
+msgid "{n} sector"
+msgid_plural "{n} sectors"
+msgstr[0] "מגזר {n}"
+msgstr[1] "{n} מגזרים"
+
+#: src/udisks/smart.cpp
+#, python-brace-format
+msgid "{n} minute"
+msgid_plural "{n} minutes"
+msgstr[0] "{n} דק׳"
+msgstr[1] "{n} דקות"
+
+#: src/udisks/smart.cpp
+#, python-brace-format
+msgid "{value} (threshold {threshold})"
+msgstr "{value} (סף {threshold})"
+
+#: src/udisks/smart.cpp
+msgid "Available Spare"
+msgstr "עתודה זמינה"
+
+#: src/udisks/smart.cpp
+msgid "Wear"
+msgstr "בלאי"
+
+#: src/udisks/smart.cpp
+msgid "Data Read"
+msgstr "נתונים שנקראו"
+
+#: src/udisks/smart.cpp
+msgid "Data Written"
+msgstr "נתונים שנכתבו"
+
+#: src/udisks/smart.cpp
+msgid "Busy Time"
+msgstr "זמן עומס"
+
+#: src/udisks/smart.cpp
+msgid "Power Cycles"
+msgstr "מחזורי הפעלה"
+
+#: src/udisks/smart.cpp
+msgid "Unsafe Shutdowns"
+msgstr "כיבויים לא בטוחים"
+
+#: src/udisks/smart.cpp
+msgid "Media Errors"
+msgstr "שגיאות מדיה"
+
+#: src/udisks/smart.cpp
+msgid "Error Log Entries"
+msgstr "רשומות ביומן השגיאות"
+
+#: src/udisks/smart.cpp
+msgid "Warning Temperature"
+msgstr "טמפרטורת אזהרה"
+
+#: src/udisks/smart.cpp
+msgid "Critical Temperature"
+msgstr "טמפרטורה קריטית"
+
+#: src/udisks/smart.cpp
+msgid "Time Above Warning"
+msgstr "זמן מעל סף האזהרה"
+
+#: src/udisks/smart.cpp
+msgid "Time Above Critical"
+msgstr "זמן מעל הסף הקריטי"
+
+#: src/views/detail.cpp
+msgid "No Disks"
+msgstr "אין דיסקים"
+
+#: src/views/detail.cpp
+msgid "Disks, volumes and disk images show here when they are attached."
+msgstr "דיסקים, אמצעי אחסון ודמויות דיסק יופיעו כאן לאחר חיבורם."
+
+#: src/views/detailcards.cpp
+#, python-brace-format
+msgid "{percent}%"
+msgstr "{percent}%"
+
+#: src/views/detailcontent.cpp
+msgid "Erasing"
+msgstr "מחיקה"
+
+#: src/views/detailcontent.cpp
+msgid "Checking"
+msgstr "בדיקה"
+
+#: src/views/detailcontent.cpp
+msgid "Repairing"
+msgstr "תיקון"
+
+#: src/views/detailcontent.cpp
+msgid "Resizing"
+msgstr "שינוי גודל"
+
+#: src/views/detailcontent.cpp
+msgid "Mounting"
+msgstr "עגינה"
+
+#: src/views/detailcontent.cpp
+msgid "Unmounting"
+msgstr "ניתוק עגינה"
+
+#: src/views/detailcontent.cpp
+msgid "Adding a partition"
+msgstr "הוספת מחיצה"
+
+#: src/views/detailcontent.cpp
+msgid "Deleting a partition"
+msgstr "מחיקת מחיצה"
+
+#: src/views/detailcontent.cpp
+msgid "Changing the partition"
+msgstr "שינוי המחיצה"
+
+#: src/views/detailcontent.cpp
+msgid "Unlocking"
+msgstr "ביטול נעילה"
+
+#: src/views/detailcontent.cpp
+msgid "Locking"
+msgstr "נעילה"
+
+#: src/views/detailcontent.cpp
+msgid "Ejecting"
+msgstr "שליפה"
+
+#: src/views/detailcontent.cpp
+msgid "Powering off"
+msgstr "כיבוי"
+
+#: src/views/detailcontent.cpp
+msgid "Running a self-test"
+msgstr "הפעלת בדיקה עצמית"
+
+#: src/views/detailcontent.cpp
+msgid "Attaching"
+msgstr "חיבור"
+
+#: src/views/detailcontent.cpp
+msgid "Working"
+msgstr "בעבודה"
+
+#: src/views/detailcontent.cpp src/views/sidebar.cpp
+msgid "External"
+msgstr "חיצוני"
+
+#: src/views/detailcontent.cpp src/views/sidebar.cpp
+msgid "Internal"
+msgstr "פנימי"
+
+#: src/views/detailcontent.cpp
+msgid "Optical Disc"
+msgstr "תקליטור אופטי"
+
+#: src/views/detailcontent.cpp
+msgid "Flash Memory"
+msgstr "זיכרון הבזק"
+
+#: src/views/detailcontent.cpp
+msgid "Hard Disk"
+msgstr "דיסק קשיח"
+
+#. TRANSLATORS: an encrypted volume that is locked, such as "LUKS (Locked)".
+#: src/views/detailcontent.cpp
+#, python-brace-format
+msgid "{type} (Locked)"
+msgstr "{type} (נעול)"
+
+#. TRANSLATORS: an unlocked encrypted volume, such as "ext4 (Encrypted)".
+#: src/views/detailcontent.cpp
+#, python-brace-format
+msgid "{type} (Encrypted)"
+msgstr "{type} (מוצפן)"
+
+#: src/views/detailcontent.cpp
+msgid "Free"
+msgstr "פנוי"
+
+#: src/views/detailcontent.cpp
+msgid "Location"
+msgstr "מיקום"
+
+#: src/views/detailcontent.cpp
+msgid "Capacity"
+msgstr "קיבולת"
+
+#: src/views/detailcontent.cpp
+msgid "S.M.A.R.T. Status"
+msgstr "מצב S.M.A.R.T."
+
+#: src/views/detailcontent.cpp
+msgid "Access"
+msgstr "גישה"
+
+#: src/views/detailcontent.cpp
+msgid "Used"
+msgstr "בשימוש"
+
+#: src/views/detailcontent.cpp
+msgid "Other"
+msgstr "אחר"
+
+#: src/views/detailcontent.cpp
+msgid "Mount Point"
+msgstr "נקודת עגינה"
+
+#: src/views/detailcontent.cpp
+msgid "Not Mounted"
+msgstr "לא מעוגן"
+
+#: src/views/detailcontent.cpp
+msgid "Available"
+msgstr "זמין"
+
+#: src/views/detailcontent.cpp
+msgid "Owner"
+msgstr "בעלים"
+
+#: src/views/diskwindow.cpp src/views/toolbar.cpp cutefish-disk-utility.desktop
+msgid "Disk Utility"
+msgstr "כלי הדיסקים"
+
+#: src/views/diskwindow.cpp
+msgid "The operation was refused."
+msgstr "הפעולה נדחתה."
+
+#: src/views/diskwindow.cpp
+msgid "Show Only Volumes"
+msgstr "הצגת אמצעי אחסון בלבד"
+
+#: src/views/diskwindow.cpp
+msgid "Show All Devices"
+msgstr "הצגת כל ההתקנים"
+
+#: src/views/diskwindow.cpp
+msgid "An operation is in progress."
+msgstr "מתבצעת פעולה."
+
+#: src/views/diskwindow.cpp
+msgid "Quitting now stops it partway, which can leave the disk unusable. Wait until it is done."
+msgstr "יציאה כעת תעצור את הפעולה באמצע ועלולה להשאיר את הדיסק בלתי שמיש. יש להמתין לסיום הפעולה."
+
+#: src/views/diskwindow.cpp
+msgid "Keep Running"
+msgstr "המשך הפעלה"
+
+#: src/views/diskwindow.cpp
+msgid "Quit Anyway"
+msgstr "יציאה בכל זאת"
+
+#: src/views/diskwindow.cpp
+msgid "OK"
+msgstr "אישור"
+
+#: src/views/diskwindow.cpp
+msgid "Erases, partitions, checks and images the disks of your computer."
+msgstr "מחיקה, חלוקה למחיצות, בדיקה ויצירת דמויות של הדיסקים במחשב."
+
+#: src/views/diskwindow.cpp
+msgid "About Disk Utility"
+msgstr "על כלי הדיסקים"
+
+#: src/views/diskwindow.cpp
+msgid "Hide Disk Utility"
+msgstr "הסתרת כלי הדיסקים"
+
+#: src/views/diskwindow.cpp
+msgid "Quit Disk Utility"
+msgstr "יציאה מכלי הדיסקים"
+
+#: src/views/diskwindow.cpp
+msgid "File"
+msgstr "קובץ"
+
+#: src/views/diskwindow.cpp
+msgid "New Image"
+msgstr "דמות חדשה"
+
+#: src/views/diskwindow.cpp
+msgid "Close Window"
+msgstr "סגירת חלון"
+
+#: src/views/diskwindow.cpp
+msgid "Edit"
+msgstr "עריכה"
+
+#: src/views/diskwindow.cpp
+msgid "Window"
+msgstr "חלון"
+
+#: src/views/diskwindow.cpp
+msgid "Minimize"
+msgstr "מזעור"
+
+#: src/views/diskwindow.cpp
+msgid "Zoom"
+msgstr "שינוי גודל"
+
+#: cutefish-disk-utility.desktop
+msgid "Manage disks, volumes and disk images"
+msgstr "ניהול דיסקים, אמצעי אחסון ודמויות דיסק"
+
+#: cutefish-disk-utility.desktop
+msgid "Disk;Drive;Volume;Partition;Format;Erase;Mount;Image;ISO;USB;"
+msgstr "דיסק;כונן;אמצעי אחסון;מחיצה;אתחול;מחיקה;עגינה;דמות;ISO;USB;"
