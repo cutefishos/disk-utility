@@ -2463,3 +2463,15 @@ msgstr "Disk;Drive;Volume;Partition;Format;Erase;Mount;Image;ISO;USB;Festplatte;
 
 #~ msgid "The disk image holds the running system."
 #~ msgstr "Das Image enthält das laufende System."
+
+#: src/dialogs/firstaid.cpp
+msgid "Btrfs volumes are only checked, not repaired."
+msgstr "Btrfs-Volumes werden nur überprüft, nicht repariert."
+
+#: src/dialogs/firstaid.cpp
+msgid "The check found errors or could not be finished: {message}"
+msgstr "Die Überprüfung hat Fehler gefunden oder konnte nicht abgeschlossen werden: {message}"
+
+#: src/dialogs/firstaid.cpp
+msgid "Btrfs volumes are not repaired here, because a repair can make the damage worse. Back up the data on it first."
+msgstr "Btrfs-Volumes werden hier nicht repariert, weil eine Reparatur den Schaden vergrößern kann. Sichern Sie zuerst die Daten darauf."

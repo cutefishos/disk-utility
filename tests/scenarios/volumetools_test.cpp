@@ -677,3 +677,25 @@ TEST_F(VolumeToolsTest, FirstAidKeepsTheDiskThroughARefusedCall)
     runPosted();
     EXPECT_FALSE(scenario.application.operations().isBusy(sample::kStick));
 }
+
+TEST_F(VolumeToolsTest, FirstAidNeverRepairsBtrfs)
+{
+    scenario.model().changeProperties(sample::kMbrLinux, udisks::interface::kBlock,
+                                      {{"IdType", Variant(std::string("btrfs"))}});
+    runPosted();
+    select("v:" + sample::kMbrLinux);
+    ASSERT_TRUE(actions.trigger(Action::FirstAid));
+    {
+        auto confirm = over(scenario.driver);
+        ASSERT_TRUE(confirm);
+        confirm->clickText("Run");
+    }
+    runPosted();
+    answer(available(true));
+    EXPECT_EQ(answer(value(Variant(false))).method, "Check");
+    runPosted();
+    EXPECT_EQ(methods(), (std::vector<std::string>{"CanCheck", "Check"}));
+    auto dialog = over(scenario.driver);
+    ASSERT_TRUE(dialog);
+    EXPECT_NE(dialog->find<TextArea>("firstAid:log")->text().find("not repaired"), std::string::npos);
+}
