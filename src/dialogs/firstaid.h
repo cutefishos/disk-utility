@@ -100,6 +100,7 @@ private:
     void runCheck();
     void repairVolume();
     void remount();
+    void logBtrfsAdvice();
     // A step failed: the run goes on with the next volume, or stops when
     // the password prompt was dismissed.
     bool stopOnCancel(const udisks::Result& result);

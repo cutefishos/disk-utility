@@ -239,6 +239,9 @@ void FirstAid::start(const Selection& selection)
         text = anyMounted ? tr("First Aid checks the volume for errors and repairs the ones it finds. The volume is "
                                "unmounted while it is checked, so its files can’t be used until it’s done.")
                           : tr("First Aid checks the volume for errors and repairs the ones it finds.");
+    const bool btrfs = std::any_of(volumes.begin(), volumes.end(), [](const Volume& v) { return v.type == "btrfs"; });
+    if (btrfs)
+        text += std::string(" ") + tr("Btrfs volumes are only checked, not repaired.");
     m_confirm = std::make_unique<ConfirmDialog>(&m_context.window,
                                                 format(tr("Run First Aid on “{name}”?"), {{"name", name}}), text);
     m_confirm->setConfirmText(tr("Run"));
@@ -409,7 +412,14 @@ void FirstAid::runCheck()
         rehold();
         if (!result.ok()) {
             if (!stopOnCancel(result)) {
-                log(format(tr("The check failed: {message}"), {{"message", result.errorMessage}}));
+                // UDisks2 reports errors found on Btrfs as a failed check too.
+                if (m_volumes[m_index].type == "btrfs") {
+                    log(format(tr("The check found errors or could not be finished: {message}"),
+                               {{"message", result.errorMessage}}));
+                    logBtrfsAdvice();
+                } else {
+                    log(format(tr("The check failed: {message}"), {{"message", result.errorMessage}}));
+                }
                 ++m_failed;
             }
             remount();
@@ -429,6 +439,14 @@ void FirstAid::runCheck()
 void FirstAid::repairVolume()
 {
     const std::string type = m_volumes[m_index].type;
+    // "btrfs check --repair" can make the damage worse, and Btrfs's own
+    // advice is not to run it.
+    if (type == "btrfs") {
+        logBtrfsAdvice();
+        ++m_failed;
+        remount();
+        return;
+    }
     m_context.operations.canRepair(type, [this, type, alive = std::weak_ptr<bool>(m_alive)](
                                                  bool available, const std::string& missing) {
         if (alive.expired())
@@ -469,6 +487,12 @@ void FirstAid::repairVolume()
         });
         heldThrough();
     });
+}
+
+void FirstAid::logBtrfsAdvice()
+{
+    log(tr("Btrfs volumes are not repaired here, because a repair can make the damage worse. Back up the data on it "
+           "first."));
 }
 
 void FirstAid::remount()

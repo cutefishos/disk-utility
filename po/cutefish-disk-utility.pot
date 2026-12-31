@@ -2452,3 +2452,15 @@ msgstr ""
 #: cutefish-disk-utility.desktop
 msgid "Disk;Drive;Volume;Partition;Format;Erase;Mount;Image;ISO;USB;"
 msgstr ""
+
+#: src/dialogs/firstaid.cpp
+msgid "Btrfs volumes are only checked, not repaired."
+msgstr ""
+
+#: src/dialogs/firstaid.cpp
+msgid "The check found errors or could not be finished: {message}"
+msgstr ""
+
+#: src/dialogs/firstaid.cpp
+msgid "Btrfs volumes are not repaired here, because a repair can make the damage worse. Back up the data on it first."
+msgstr ""
