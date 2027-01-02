@@ -2452,3 +2452,18 @@ msgstr ""
 #: cutefish-disk-utility.desktop
 msgid "Disk;Drive;Volume;Partition;Format;Erase;Mount;Image;ISO;USB;"
 msgstr ""
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "“{name}” still holds data from an earlier startup disk that the system reads as partitions. Clearing it needs an administrator’s password."
+msgstr ""
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "The leftover data on “{name}” could not be cleared."
+msgstr ""
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "The leftover data on “{name}” could not be cleared: {reason}"
+msgstr ""

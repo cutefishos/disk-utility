@@ -2451,3 +2451,18 @@ msgstr "Lemezek, kötetek és lemezképek kezelése"
 #: cutefish-disk-utility.desktop
 msgid "Disk;Drive;Volume;Partition;Format;Erase;Mount;Image;ISO;USB;"
 msgstr "Lemez;Meghajtó;Kötet;Partíció;Formázás;Letörlés;Törlés;Csatolás;Lemezkép;ISO;USB;"
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "“{name}” still holds data from an earlier startup disk that the system reads as partitions. Clearing it needs an administrator’s password."
+msgstr "„{name}” még mindig tartalmaz egy korábbi indítólemezről származó adatokat, amelyeket a rendszer partíciókként olvas. A törlésükhöz rendszergazdai jelszó szükséges."
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "The leftover data on “{name}” could not be cleared."
+msgstr "A(z) „{name}” maradványadatai nem törölhetők."
+
+#: src/dialogs/plan_runner.cpp
+#, python-brace-format
+msgid "The leftover data on “{name}” could not be cleared: {reason}"
+msgstr "A(z) „{name}” maradványadatai nem törölhetők: {reason}"
